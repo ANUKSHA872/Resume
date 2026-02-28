@@ -1,0 +1,63 @@
+/* Design system: 4 colors, 8/16/24/40/64px spacing, serif headings, accent #8B0000 */
+
+:root {
+  /* 4 colors only */
+  --color-bg: #F7F6F3;
+  --color-text: #1a1a1a;
+  --color-accent: #8B0000;
+  --color-muted: #6b6b6b;
+
+  /* Spacing scale: 8/16/24/40/64px */
+  --space-8: 8px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-40: 40px;
+  --space-64: 64px;
+
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  letter-spacing: 0.02em;
+  font-weight: 600;
+}
+
+h1 { font-size: 2rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.25rem; }
+
+a {
+  font-weight: 500;
+  color: var(--color-accent);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid var(--color-muted);
+  padding: var(--space-8) var(--space-16);
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  cursor: pointer;
+}
